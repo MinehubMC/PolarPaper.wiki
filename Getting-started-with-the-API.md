@@ -41,8 +41,3 @@ dependencies {
     server("polarpaper", load = Load.BEFORE, required = true)
 }
 ```
-
-## Using without the plugin (shaded)
-If you'd prefer to build Polar into your plugin, there is no need to add as a dependency in Gradle or plugin.yml.
-
-Simply run `PolarPaper.registerEvents();` in your plugin's `onEnable`
